@@ -135,6 +135,11 @@ Research corpora are not included because they contain personal data.
 
 **Status.** This is research software, not a validated autonomous investigator. Passing tests show the software behaves as designed, not that its conclusions are true.
 
+## Open-Core & Commercial Edition
+
+This repository contains the open-source core of **Social Framework** under the [Apache 2.0](LICENSE) license (see [`NOTICE`](NOTICE)).
+Extended modules for commercial and institutional deployments (analyst evaluation and untrusted-text injection defense, satellite verification via NASA FIRMS / Sentinel-1, academic PDF publishing, automated QA gates, and custom client connectors) are maintained separately in the proprietary **Social Enterprise** edition under commercial licensing.
+
 ## Citation and license
 
 Cite via [`CITATION.cff`](CITATION.cff). Licensed under [Apache 2.0](LICENSE).
